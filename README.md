@@ -1,5 +1,14 @@
 # Fastest Phone Normalizer
 
+Turns messy phone numbers into E.164, one per line:
+
+| Input | Output |
+| --- | --- |
+| `(415) 555-2671` | `+14155552671` |
+| `+44 (0)20 7946 0958` | `+442079460958` |
+| `0049 30 901820 ext. 12` | `+4930901820` |
+| `hello` | `INVALID` |
+
 Entry point: `main.ts` (run with `node main.ts`, Node.js 22). `main.ts` is a
 single line, `import "./main.mjs";`, and all logic lives in `main.mjs`.
 
